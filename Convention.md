@@ -16,7 +16,8 @@
 
 ---
 
-## 2️⃣ Commit Message Conventions ✅ 커밋 메시지 규칙
+## 2️⃣ Commit Message Conventions 
+✅ 커밋 메시지 규칙
 | Type        | Description |
 |------------|----------------------------------------------------------|
 | `feat`     | 새로운 기능 추가 |
