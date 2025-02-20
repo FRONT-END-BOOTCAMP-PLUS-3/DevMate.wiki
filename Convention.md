@@ -49,14 +49,15 @@
 ✅ 폴더 및 파일 네이밍 규칙
 | Type         | Naming Convention |
 |-------------|-----------------|
-| 폴더명       | `camelCase` |
-| 훅 폴더명    | `use-` 접두어 사용 (예: `use-auth`, `use-fetch`) |
+| 폴더명/파일명      | `camelCase` |
+| 훅 파일명    | `use-` 접두어 사용 (예: `use-auth`, `use-fetch`) |
 | 변수명       | `camelCase` |
 | 컴포넌트명   | `PascalCase` |
 
 ---
 
 ## 4️⃣ BEM에서 자주 사용하는 형식적 용어
+순서: `container` - `wrapper` - `box`
 | 용어        | 설명 |
 |------------|----------------|
 | `container` | 가장 일반적인 레이아웃 컨테이너 |
@@ -86,7 +87,7 @@
 ## 5️⃣ React 개발 컨벤션 
 ✅ 컴포넌트 선언 방식
 ```
-export default function LoginPage() {
+export default const LoginPage = () => {
   return <div>Login Page</div>;
 }
 ```
@@ -98,6 +99,19 @@ function loginHandler() {
 }
 <button onClick={loginHandler}>Login</button>
 ```
+
+✅ api 호출 함수 네이밍
+방식: 앞에 get, post, put, delete등의 메서드를 붙이고 뒤에는 알아서
+```
+function getUser() {
+  fetch(/api/user);
+}
+```
+
+✅ **type** OR **interface**
+- `type`: union, intersection, tuple, generic에만
+- `interface`: props나 일반 타입
+
 
 ✅ 함수 선언 순서
 1. **상태 관리 (`useState`)**
