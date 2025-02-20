@@ -1,2 +1,2 @@
 ---
-_🦁LikeLion FESP 3기 2차 프로젝트_
+_🦁 LikeLion FESP 3기 2차 프로젝트_
