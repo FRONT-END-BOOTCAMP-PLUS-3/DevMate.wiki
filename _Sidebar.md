@@ -6,7 +6,7 @@
 ## **🎨 About Project**
 
 
-## **📂 Documentation**
+## **📂 Document**
 
 - [Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/DevMate/wiki/Convention)
 
