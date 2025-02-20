@@ -1,5 +1,7 @@
 # **🖥️ DevMate, 데브메이트**
 
+## **👾 About Team**
+
 ## **🎨 About Project**
 
 
