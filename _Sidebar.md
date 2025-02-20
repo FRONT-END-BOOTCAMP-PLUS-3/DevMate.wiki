@@ -5,7 +5,7 @@
 
 ## **🎨 About Project**
 - [Techstack](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/DevMate/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
-- [ERD](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/DevMate/wiki/ERD)
+- [Database](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/DevMate/wiki/ERD)
 ## **📂 Document**
 
 - [Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/DevMate/wiki/Convention)
