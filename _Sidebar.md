@@ -18,3 +18,4 @@
 
 
 ## **✨ Conference notes**
+- [25.02.14(금)](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/DevMate/wiki/25.02.14-(%EA%B8%88))
