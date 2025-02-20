@@ -4,7 +4,10 @@
 ![image](https://github.com/user-attachments/assets/97106a57-e861-470b-aa99-58ed320b4073)
 - https://prisma-editor.vercel.app/schema/13937
 
+<br />
+
 # 🗒️ SQL 생성문
+
 ```js
 generator client {
   provider = "prisma-client-js"
@@ -174,6 +177,7 @@ model TechStackTag {
 
 // npx prisma migrate dev --name init
 ```
+<br />
 
 # 📌 테이블 삭제 시 영향도 정리
 
