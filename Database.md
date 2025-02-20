@@ -2,7 +2,7 @@
 
 # 📔ERD
 ![image](https://github.com/user-attachments/assets/97106a57-e861-470b-aa99-58ed320b4073)
-- https://prisma-editor.vercel.app/schema/13937
+- https://prisma-editor.vercel.app/schema/13937?token=cm7cs90kr0004sq1cjzsisikc
 
 <br />
 
