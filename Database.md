@@ -1,7 +1,7 @@
 - 최대한 백엔드에서 비즈니스 로직을 처리할 수 있도록 설계하였습니다.
 
 # 📔ERD
-![image](https://github.com/user-attachments/assets/97106a57-e861-470b-aa99-58ed320b4073)
+![image](https://github.com/user-attachments/assets/4f8530cb-c25b-43a6-97e7-9d194e841fbf)
 - https://prisma-editor.vercel.app/schema/13937?token=cm7cs90kr0004sq1cjzsisikc
 
 <br />
@@ -9,6 +9,7 @@
 # 🗒️ SQL 생성문
 
 ```js
+
 generator client {
   provider = "prisma-client-js"
 }
@@ -70,6 +71,8 @@ model Project {
   projectPeriodEnd   DateTime   // 프로젝트 종료 기간
   recruitmentStart   DateTime   // 모집 시작일
   recruitmentEnd     DateTime   // 모집 마감일
+  like               Int        // 좋아요
+  hits               Int        // 조회수
   createdAt          DateTime   @default(now()) // 생성일
 
   leader            User       @relation(fields: [leaderId], references: [id], onDelete: Cascade) // 프로젝트 리더
